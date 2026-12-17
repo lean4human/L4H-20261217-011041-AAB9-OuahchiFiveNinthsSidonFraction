@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011041-AAB9-OuahchiFiveNinthsSidonFraction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "adf7b0492279bb07f9a233da146692d2fb495090fdc5a8aa2388b79c617622d6",
+      "source": {
+        "revision": "f214d0ff85ee84b05134add31c72bcf62c84dbdc",
+        "path": "README.md",
+        "sha256": "1f1aec4b9fed72bae0733914b16417388c2a6adc41537aae53087e41fb5b1310",
+        "authors": [
+          "Amin Ouahchi"
+        ],
+        "locator": "Amin Ouahchi, preprint dated 1 December 2026. Section 8, Where the constant stands, p. 10, last sentence. Definitions in Section 1, p. 1.",
+        "prior_credit": "Paul Erdős posed the optimal-constant problem. Gyárfás and Lehel and then Ma and Tang proved bounds. The anonymous reader supplied the self-similar construction, which Christopher Gilson and Open Problems Lab formalized. Pan Arabica Systems formalized the stronger universal lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $c_*$ be the supremum of the real numbers $c$ such that every finite $(4,5)$-set $A\\subseteq\\mathbb{R}$ contains a Sidon subset $S$ with $|S|\\ge c|A|$. Is $c_*=\\frac{5}{9}$, as conjectured by Amin Ouahchi?\n\nFor $n\\ge 1$, let $f(n)$ be the minimum, over all $(4,5)$-sets of size $n$, of the size of a largest Sidon subset. Ma and Tang proved that $c_*=\\inf_{n\\ge 1}f(n)/n=\\lim_{n\\to\\infty}f(n)/n$. The strongest bounds supported by the cited Lean proofs give $\\frac{6}{11}\\le c_*\\le\\frac{5}{9}$.",
+          "title": "Ouahchi’s five-ninths conjecture for the Sidon fraction in Erdős Problem 757",
+          "value": "This fixes a specific conjectured value for the optimal fraction. The existing upper construction reduces the remaining mathematical question to a universal Sidon-subset guarantee of five ninths."
+        },
+        "zh": {
+          "statement": "设 $c_*$ 是满足下列条件的实数 $c$ 的上确界。每个有限 $(4,5)$ 集 $A\\subseteq\\mathbb{R}$ 都含有 Sidon 子集 $S$，使得 $|S|\\ge c|A|$。Amin Ouahchi 猜想 $c_*=\\frac{5}{9}$。这个等式成立吗？\n\n对 $n\\ge 1$，令 $f(n)$ 为在所有大小为 $n$ 的 $(4,5)$ 集中，最大 Sidon 子集大小的最小值。Ma 与 Tang 证明了 $c_*=\\inf_{n\\ge 1}f(n)/n=\\lim_{n\\to\\infty}f(n)/n$。所引 Lean 证据给出的最强上下界是 $\\frac{6}{11}\\le c_*\\le\\frac{5}{9}$。",
+          "title": "埃尔德什问题 757 的 Sidon 子集比例九分之五猜想",
+          "value": "这一命题明确了最佳比例的猜想值。已有构造给出了九分之五上界，因此剩下的问题是证明所有四点五距离集合都含有达到该比例的 Sidon 子集。"
+        }
+      }
+    }
+  }
 }
